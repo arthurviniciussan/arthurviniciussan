@@ -1,18 +1,22 @@
 # Hello! I'm Arthur Santos 👋
 
-### Backend Developer in Progress · Java & Spring · Learning C#/.NET
+### Desenvolvedor Full Stack Freelancer · Java & Spring · Estudando Machine Learning
 
-Estudante de Análise e Desenvolvimento de Sistemas (conclusão prevista para 2028), focado em backend
-e em escrever código que outra pessoa consiga ler depois. Estudo todos os dias e gosto de projetos com
-regras de negócio de verdade,não só CRUD.
+Estudante do 3º semestre de Análise e Desenvolvimento de Sistemas e desenvolvedor freelancer.
+Gosto de escrever código que outra pessoa consiga ler depois e de projetos com regras de negócio de
+verdade, não só CRUD. Nos projetos da faculdade, normalmente sou eu quem assume a liderança do time.
 
-- 🎓 ADS · foco em backend e arquitetura de aplicações
+- 💼 Desenvolvedor **freelancer** full stack, entregando sistemas reais para clientes
 - ☕ Java + Spring Boot como stack principal
-- 🟣 Aprendendo C# e o ecossistema .NET (ASP.NET Core)
-- ⚛️ Front quando o projeto pede: React + TypeScript, Vite, TanStack, Zod
+- 🧩 Arquitetura de microsserviços, mensageria com Kafka e cache com Redis
+- ⚛️ Front-end com React + TypeScript, Vite, TanStack, Zod
+- 🐳 Docker, deploy em VPS e o ciclo completo de uma aplicação web, do banco ao front
 - 🧪 Testes automatizados na prática (JUnit 5, AssertJ, Testcontainers, Vitest) e design patterns
+- 🤖 Estudando Machine Learning com Python, já em nível intermediário
+- 🌎 Inglês fluente
+- 🧭 Costumo liderar os projetos em grupo da faculdade
 - 🐧 Linux no dia a dia (Zorin OS)
-- 💼 Aberto a oportunidades de **estágio** em desenvolvimento
+- 🎯 Buscando vagas de **desenvolvedor júnior** ou **estágio** para ganhar experiência no mercado
 
 ---
 
@@ -22,7 +26,6 @@ regras de negócio de verdade,não só CRUD.
 
 <p align="left">
   <img alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img alt="C#" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
   <img alt="TypeScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
   <img alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
   <img alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
@@ -33,7 +36,6 @@ regras de negócio de verdade,não só CRUD.
 
 <p align="left">
   <img alt="Spring Boot" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
-  <img alt=".NET" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg">
   <img alt="Node.js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
   <img alt="MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
   <img alt="PostgreSQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
@@ -68,8 +70,8 @@ de lançamentos com km incoerente. Mobile-first, porque quem lança está no pá
 
 ## 📚 Estudando agora
 
-`Design Patterns` · `Swagger/OpenAPI` · `Observabilidade e logs` · `CI/CD com GitHub Actions` ·
-`C# e ASP.NET Core`
+`Machine Learning` · `Design Patterns` · `Swagger/OpenAPI` · `Observabilidade e logs` ·
+`CI/CD com GitHub Actions`
 
 ---
 
